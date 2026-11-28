@@ -21,119 +21,147 @@
 
 <p>Deed Diary ("the app") is an Islamic lifestyle companion app for
 tracking good deeds, reading Quran, and practicing Arabic writing.
-This policy explains what data we collect and how we handle it.</p>
+This policy explains what data the app handles, what leaves your
+device, and what choices you have.</p>
 
-<h2>1. Data We Store on Your Device</h2>
-<p>The following data is stored <strong>locally on your device only</strong>.
-It is never sent to our servers, never shared with third parties,
-and is deleted when you uninstall the app.</p>
+<h2>1. Data Stored on Your Device</h2>
+<p>The app saves the following on your device. We do not run a server
+that receives these records, and we cannot read them. Some information
+about how you use these features is sent to our analytics provider
+(Section 3).</p>
 <ul>
   <li>Good deeds you log (category, quantity, optional note,
       optional mood score, optional reflection text)</li>
-  <li>Prayer logs (completed prayers, sunnah options)</li>
-  <li>Dhikr counts and custom dhikr items</li>
-  <li>Quran bookmarks and memorization (hifz) goals/progress</li>
-  <li>Your manually selected city for prayer times (city, region,
-      country, approximate coordinates) — matched against a city
-      list bundled with the app, never sent to a server</li>
+  <li>Prayer and fasting logs</li>
+  <li>Dhikr counts, notes and custom dhikr items</li>
+  <li>Quran bookmarks and memorization (hifz) goals and progress</li>
+  <li>Your location for prayer times (city, region, country,
+      coordinates)</li>
   <li>App settings (language, selected Quran translation, font size,
       selected reciter, last opened page)</li>
   <li>Writing practice session data</li>
 </ul>
+<p><strong>Device backup:</strong> if backup is turned on for your
+device, your device's backup service (for example, Google's backup on
+Android) may save a copy of app data to your own account and restore it
+when you reinstall the app or set up a device. We cannot access that
+backup. You can manage it in your device's backup settings.</p>
 
-<h2>2. Data We Do NOT Collect</h2>
+<h2>2. What We Do Not Do</h2>
 <ul>
-  <li>We do not collect your name or email address, and we do not
-      have user accounts or login systems</li>
-  <li>We do not serve advertisements</li>
-  <li>We do not sell your data to anyone</li>
-  <li>Quran text, verse translations (English, Indonesian, Bengali,
-      Urdu, Hindi, Tamil, Telugu) and surah names are bundled with the
-      app and read from your device — choosing or switching a
+  <li>The app has no user accounts or login, and does not ask for your
+      name, email address or phone number</li>
+  <li>We do not show advertisements</li>
+  <li>We do not sell your data</li>
+  <li>The analytics events we add do not include your deed notes, mood
+      scores, reflections, amounts, or any other text you type</li>
+  <li>Quran text, verse translations and surah names are bundled with
+      the app and read from your device. Choosing or switching a
       translation does not contact any server</li>
-  <li>Your deeds, Quran reading, dhikr, prayer, and writing-practice
-      data never leave your device and are never visible to us</li>
 </ul>
-<p>As described in Section 4 below, we do use Firebase to collect
-limited, anonymous diagnostic and usage data — this is the only
-data that leaves your device.</p>
 
-<h2>3. Location & Qibla Direction</h2>
-<p>The app requests approximate location permission to calculate
-accurate Islamic prayer times and Qibla direction for your area
-using a local algorithm — no location data is sent to any server.
-You may deny this permission and instead manually select your city
-from a bundled list (Section 1); prayer times and Qibla direction
-are then calculated from that selection.</p>
-<p>The Qibla Finder also uses your device's compass/magnetometer
-sensor to show the live direction to the Ka'bah. This sensor
-reading is processed entirely on your device and is never
-transmitted anywhere.</p>
-
-<h2>4. Analytics & Crash Reporting (Firebase)</h2>
-<p>The app uses Google Firebase Analytics and Firebase Crashlytics
-to help us understand which features are used and to diagnose
-crashes or errors so we can fix them.</p>
+<h2>3. Analytics (Firebase Analytics)</h2>
+<p>We use Google Analytics for Firebase to understand which features are
+used. <strong>Because this is an app for Islamic practice, this usage
+information can reveal things about your religious activity.</strong></p>
+<p>The app sends these events:</p>
 <ul>
-  <li>Firebase Analytics collects anonymous usage events (e.g. which
-      screens are opened, which features are used) and a
-      non-personal, pseudonymous device/installation identifier.
-      It does not collect your name, email, or any of your deed,
-      Quran, dhikr, or prayer data</li>
-  <li>Firebase Analytics may use your device's Advertising ID
-      (Android) as a pseudonymous identifier for analytics attribution.
-      You can reset or opt out of Advertising ID-based tracking at
-      any time in your device's Settings → Privacy → Ads</li>
-  <li>Firebase Crashlytics collects crash and error reports
-      (e.g. stack traces, device model, OS version) to help us
-      identify and fix bugs</li>
-  <li>This data is processed by Google in accordance with the
-      <a href="https://firebase.google.com/support/privacy">Firebase
-      Privacy and Security policy</a></li>
+  <li>The category of a deed you add or remove (for example prayer,
+      fasting, charity or dhikr)</li>
+  <li>The type of fast you add or remove</li>
+  <li>The internal ID of a dhikr you count, or add to or remove from
+      your deeds. A custom dhikr has a random ID; its text is not
+      sent</li>
+  <li>The surah number when you open a surah, finish writing practice,
+      add or remove a bookmark, change reading mode, create, change,
+      delete or complete a memorization goal, or mark a verse as
+      memorized</li>
+  <li>The type of content you share (for example, a verse)</li>
+  <li>That you viewed the subscription screen, and which product you
+      bought</li>
 </ul>
+<p>Firebase Analytics also collects some information automatically:</p>
+<ul>
+  <li>An app-instance ID, which identifies this installation of the
+      app</li>
+  <li>Your device's Advertising ID (Android). You can reset or delete it
+      in your device's privacy or ads settings</li>
+  <li>An approximate location, such as your country or region, worked
+      out from a masked IP address. The app does not send your
+      prayer-time location to Analytics</li>
+  <li>Screen views, app sessions, in-app purchase events (such as
+      product and price), and basic information about your device</li>
+</ul>
+
+<h2>4. Crash Reporting (Firebase Crashlytics)</h2>
+<p>We use Firebase Crashlytics to find and fix problems. When the app
+crashes or hits an error, Crashlytics receives a report such as the
+stack trace and error message, the app's state, your device model and
+operating system version, and installation identifiers. Google states
+that it keeps this crash data for 90 days before starting to remove
+it.</p>
+<p>Google processes Analytics and Crashlytics data for us. See
+<a href="https://firebase.google.com/support/privacy">Privacy and
+Security in Firebase</a>. This data is encrypted while it is sent.</p>
 
 <h2>5. Subscription (Pro)</h2>
-<p>If you purchase Deed Diary Pro, the transaction is processed
-by Google Play (Android) or the App Store (iOS).
-We use RevenueCat to verify your subscription status.
-RevenueCat receives an anonymous identifier and your
-purchase receipt to confirm Pro access. RevenueCat may also
-use your device's Advertising ID to verify purchase legitimacy
-and prevent subscription fraud.
-RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">
-https://www.revenuecat.com/privacy</a></p>
-<p>We do not receive your payment details. We do not store
-your subscription status on any server — it is verified
-directly between your device and RevenueCat.</p>
+<p>If you buy Deed Diary Pro, Google Play (Android) or the App Store
+(iOS) processes the payment. We do not receive your payment card or bank
+details.</p>
+<p>We use RevenueCat to check subscription status. The app contacts
+RevenueCat even if you have not bought anything. RevenueCat receives a
+randomly generated identifier and, if you buy, your purchase
+information. RevenueCat may also use your device's Advertising ID to
+check that purchases are genuine and to prevent fraud. RevenueCat keeps
+these records on its servers, and we can see them in our RevenueCat
+account. See
+<a href="https://www.revenuecat.com/privacy">RevenueCat's privacy
+policy</a>.</p>
 
-<h2>6. Quran Audio Streaming</h2>
-<p>When you play verse audio, the audio is streamed from a
-third-party CDN. Your IP address may be visible to the CDN as
-part of the standard HTTP request. No personal data is sent.</p>
+<h2>6. Quran Audio</h2>
+<p>Verse audio is streamed or downloaded from third-party audio servers,
+for playback and to draw sound waves in memorization. As with any
+internet request, those servers can see your IP address and which audio
+file is requested.</p>
 
-<h2>7. Notifications</h2>
-<p>The app can schedule local reminders on your device — for
-example, memorization (hifz) session reminders. These notifications
-are scheduled and triggered entirely on your device using your
-device's operating system. No reminder data is sent to or stored
-on any server.</p>
+<h2>7. Location and Qibla Direction</h2>
+<p>The app asks for approximate location permission to calculate prayer
+times and the Qibla direction. The calculation happens on your device,
+and the app does not send this location to any server. You can refuse
+the permission and choose your city from a bundled list instead.</p>
+<p>The Qibla Finder also uses your device's compass sensor to show the
+direction to the Ka'bah. The app processes this reading on your device
+and does not send it anywhere.</p>
 
-<h2>8. Children's Privacy</h2>
+<h2>8. Notifications</h2>
+<p>The app can schedule reminders, such as memorization session
+reminders. Your device schedules and shows them. The app does not send
+reminder data to any server.</p>
+
+<h2>9. When You Contact Us or Share</h2>
+<p>If you email us, we receive your email address and whatever you
+include. A feedback email started from the app may be pre-filled with
+details such as the app version or the dhikr you are reporting. You can
+review it before sending. When you use the share function, the content
+goes to the app or person you choose.</p>
+
+<h2>10. Children's Privacy</h2>
 <p>Deed Diary is not directed at children under 13.
 We do not knowingly collect data from children.</p>
 
-<h2>9. Data Deletion</h2>
-<p>All app data is stored on your device. To delete all data,
-uninstall the app. You may also clear individual data types
-from within the app's Settings screen.</p>
+<h2>11. Keeping and Deleting Data</h2>
+<p>You can delete some items inside the app, such as bookmarks and
+memorization goals. To remove the app's data from your device,
+uninstall the app. This does not delete a device backup, data already
+sent to the services above, or your subscription. For details and how
+to ask us to delete data, see
+<a href="data-deletion.html">Data Deletion</a>.</p>
 
-<h2>10. Changes to This Policy</h2>
-<p>We may update this policy as new features are added.
-The updated date at the top of this page will reflect
-any changes. Continued use of the app after changes
-means you accept the updated policy.</p>
+<h2>12. Changes to This Policy</h2>
+<p>We may update this policy when the app changes. The date at the top
+of this page shows the latest update.</p>
 
-<h2>11. Contact</h2>
+<h2>13. Contact</h2>
 <p>Questions about this policy:<br>
 <a href="mailto:isettyo@outlook.com">isettyo@outlook.com</a></p>
 
